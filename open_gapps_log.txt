@@ -1,0 +1,89 @@
+# Begin Open GApps Install Log
+------------------------------------------------------------------
+            ROM Android version | 8.1.0
+                   ROM Build ID | lineage_jflte-userdebug 8.1.0 OPM1.171019.011 fd5cc80458 test-keys
+          ROM Version increment | fd5cc80458
+                ROM SDK version | 27
+        ROM/Recovery modversion | 15.1-20180102_202152-UNOFFICIAL-jflte
+                Device Recovery | TWRP 3.1.1-0-c75c8a2e
+                    Device Name | jflte
+                   Device Model | jflte
+                    Device Type | phone
+                     Device CPU | armeabi-v7a,armeabi
+          Device A/B-partitions | false
+             Installer Platform | arm
+                   ROM Platform | arm
+           Display Density Used | 480
+                   Install Type | Clean[Data Wiped]
+             Smart ART Pre-ODEX | false
+Google Camera already installed | Clean
+          FaceUnlock Compatible | true
+              VRMode Compatible | false
+       Google Camera Compatible | true
+      New Camera API Compatible | false
+          Google Pixel Features | false
+          Current GApps Version | No GApps Installed
+          Google Camera version | Legacy
+       Installing GApps Zipfile | /external_sd/open_gapps-arm-8.1-nano-20171212.zip
+       Installing GApps Version | 20171212
+          Installing GApps Type | nano
+                    Config Type | 
+             Using gapps-config | Not Used
+      Remove Stock/AOSP Browser | false[NO_Chrome]
+       Remove Stock/AOSP Camera | false[NO_CameraGoogle]
+        Remove Stock/AOSP Email | false[NO_Gmail]
+      Remove Stock/AOSP Gallery | false[NO_Photos]
+     Remove Stock/AOSP Launcher | false[NO_GoogleNow/PixelLauncher]
+      Remove Stock/AOSP MMS App | false[NO_Messenger]
+     Remove Stock/AOSP Pico TTS | false[default]
+         Ignore Google Contacts | false
+           Ignore Google Dialer | false
+         Ignore Google Keyboard | false
+Ignore Google Package Installer | false
+          Ignore Google NFC Tag | false
+          Ignore Google WebView | false
+         Total System Size (KB) | 2781840
+         Used System Space (KB) | 925708
+        Current Free Space (KB) | 1856132
+   Post Install Free Space (KB) | 1614032   << See Calculations Below
+------------------------------------------------------------------
+# End Open GApps Install Log
+
+!!! WARNING !!! - Duplicate files were found between your ROM and this GApps
+package. This is likely due to your ROM's dev including Google proprietary
+files in the ROM. The duplicate files are shown in the log portion below.
+
+# Begin GApps <> ROM Duplicate File List
+/system/etc/sysconfig/framework-sysconfig.xml
+/system/lib/libjni_latinimegoogle.so
+# End GApps <> ROM Duplicate File List
+
+# Begin GApps Size Calculations
+------------------------------------------------------------------
+  TYPE  |         DESCRIPTION        |      SIZE |   TOTAL
+        |         Current Free Space |   1856132 | 1856132
+ Remove |             Existing GApps | +     928 | 1857060
+ Remove |             Obsolete Files | +    1012 | 1858072
+ Remove |              cmsetupwizard | +       0 | 1858072
+ Remove |           extservicesstock | +      64 | 1858136
+ Remove |             extsharedstock | +       0 | 1858136
+ Remove |                  provision | +      44 | 1858180
+Install |                       Core | -   88108 | 1770072
+Install |               batteryusage | -     724 | 1769348
+Install |                    calsync | -    1808 | 1767540
+Install |            dialerframework | -      32 | 1767508
+Install |                 facedetect | -     624 | 1766884
+Install |                 faceunlock | -    9544 | 1757340
+Install |                  googletts | -   22896 | 1734444
+Install |                     search | -   72052 | 1662392
+Install |                     speech | -   39144 | 1623248
+        |               Buffer Space | -    9216 | 1614032
+------------------------------------------------------------------
+                        Post Install Free Space | 1614032
+------------------------------------------------------------------
+
+# End GApps Size Calculations
+
+# Begin User's gapps-config
+
+# End User's gapps-config
